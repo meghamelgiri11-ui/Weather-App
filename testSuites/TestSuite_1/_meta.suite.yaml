@@ -1,0 +1,13 @@
+description: Create my first test suite along with dataset.
+id: 0a90aa8e-5e73-4435-bf55-2582648ba114
+name: TestSuite_1
+disabled: false
+before: []
+beforeEach: []
+testGroup: []
+testCases: []
+afterEach: []
+after: []
+runConfigs: []
+auth:
+  type: none
